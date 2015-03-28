@@ -1,3 +1,14 @@
 Welcome to the euro-modules wiki!
 
-assembly
+# Mozmo
+
+Assembly
+
+[[Installation|install-mozmo]]
+
+# Talko
+
+## Bom
+
+
+## Assembly
