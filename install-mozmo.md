@@ -2,6 +2,9 @@
 ## Jumper
 ## Power cable
 
+use 10 pin ?
+image
+
 # Mozzi library
 
 ## Install
