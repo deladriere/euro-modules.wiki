@@ -1,6 +1,5 @@
 How to assemble talko
 
-![Front](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht_side.jpg)
 
 # BOM
 
@@ -8,6 +7,7 @@ How to assemble talko
 |-----|---------------|-----------------------|---------------|------------------------|
 | 1 |  | 10 PIN HEADER | POWER |  571-5-146258-5 |
 | 1 |  | VREG LM1117SOT223 | IC3  | 621-AZ1117H-5.0TRE |
+| 2 |  | 7 seg Header |  | 517-929870-01-05-RA |
 | 4 | 100nf | C-EUC0805 | C1, C2 , C8, C10 | 77-VJ0805V104MXBPBC |
 | 5 | 10K | POT | BANK, RV1, RV2, RV3, RV4 |  688-RK09L1140A2U |
 | 3 | 10K | R-US_M0805 | R2, R10, R11 |  754-RR1220P-103D |
@@ -38,7 +38,10 @@ How to assemble talko
 
 ## Mouser Project
 
-[Mouser cart]( http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=418bc33a09)
+
+[Mouser THT cart](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=7e005e8e21)  
+[Mouser SMD cart](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=418bc33a09 )
+
 
 
 ## Extras
@@ -49,19 +52,72 @@ Thonkiconn’ – 3.5mm Jack Sockets (x50)
 
 # Populate PCB
 
+## THT side
+
+## Fix missing via
+There is a missing +5V via that need to be fixed.  
+Add a little wire to connect these to vias :  
+
+![missing via](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/wire.JPG)
+
+Apply solder from the SMD side
+
 ## SMD side
 
-There are 3 errors on the pcb
+## Add connectors 
+Start by adding the 3 connectors on the SMD side  
 
-1. the thermal pad of the 5V regulator should not connect to ground.  
-I've used a Dremel to cut the faulty connections (it should be save now) but don't make a bridge with solder to the milled ground pane.
-![Front](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pcb-e1.jpg)
-
-2. I forgot to connect the display's ground to the the ground.
-Just use a little bit of wire to do so when you are done with the SMD components.
-![Front](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pcb-e2.jpg)
-
-3. I dont' like the sound of the low-pass RC filter, so if you want to bypass it, just do like illustrated here :
-![Front](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pcb-e3.jpg)
+![connnectors](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/connectors.JPG)
 
 ## THT side
+
+## Prepare the 7segments display 
+
+![7 segments](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/7seg.JPG)
+
+You need to solder all the 10 pins to the header to have it staying in place.  
+Do this before soldering on the pcb  
+
+## Adding the pots
+
+First remove the little tooth on each pots (to have the panel flush with the 7 segments display)
+
+![remove tooth](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pot1.JPG)
+
+Cut/remove the foot on 2 pots (to avoid power shortcut via the panel's ground)
+
+![remove foot](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pot2.JPG)
+
+Place the pots in place  
+
+![place pots](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pot3.JPG)
+
+Notice the 2 pots without their foot
+
+## Place the panel
+
+Add the component but don't solder them yet  
+
+![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht.JPG)
+
+Add the panel and hold it in place with some rubber band and adjust the position before soldering
+
+![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/rubber.JPG)
+ 
+Center and fix element in place (I use a pair of plastic pliers to avoid scratching the panel)
+
+![plastic pliers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/plastic_plier.JPG)
+
+Add the cap and you are done
+
+# Testing
+
+You can use the usb power to test the module by placing the jumper in place
+
+![jumpers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/test.JPG)
+
+Attention !!! you will need to remove it prior installing the module in the your modular case to allow reseting/declaring the usb port to the computer each time you plug it.  
+If you leave it in place, you will have to switch your modular's power off and on to allow connecting the usb.
+
+# Upload sketches
+Under windows you need to install the MCP2200 driver to have the usb port recognized by the computer
