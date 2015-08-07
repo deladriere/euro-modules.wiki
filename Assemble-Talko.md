@@ -131,3 +131,5 @@ To upload sketches, simply connect the module via USB as an Arduino Uno board.
 
 To compile the Talko software you need to install the Talko modified library in your library folder.
 
+Dont' forget to also install Time library : http://playground.arduino.cc/code/time
+
