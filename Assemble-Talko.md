@@ -120,16 +120,4 @@ You can use the usb power to test the module by placing the jumper in place
 Attention !!! you will need to remove it prior installing the module in the your modular case to allow reseting/declaring the usb port to the computer each time you plug it.  
 If you leave it in place, you will have to switch your modular's power off and on to allow connecting the usb.
 
-# Upload sketches
-Under windows you need to install the MCP2200 driver to have the usb port recognized by the computer  
-
-The assembled pcb comes with all SMD's components installed and with the MCU already flashed with the Arduino bootloader. 
-
-To upload sketches, simply connect the module via USB as an Arduino Uno board.
-
-(You may want to try the blink example : the 7segment's dot is connected to pin 13 as the LED on the Arduino board)
-
-To compile the Talko software you need to install the Talko modified library in your library folder.
-
-Dont' forget to also install Time library : http://playground.arduino.cc/code/time
 
