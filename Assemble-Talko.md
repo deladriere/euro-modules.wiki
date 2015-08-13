@@ -109,7 +109,7 @@ Center and fix element in place (I use a pair of plastic pliers to avoid scratch
 
 ![plastic pliers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/plastic_plier.JPG)
 
-Add the cap and you are done
+Add the cap and you are done. Please note that the caps are really hard to get in place and need a firm press. I use a droplet of oil to help them fitting in.
 
 # Testing
 
