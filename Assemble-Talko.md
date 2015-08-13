@@ -81,7 +81,7 @@ Do this before soldering on the pcb
 
 ## Adding the pots
 
-First remove the little tooth on each pots (to have the panel flush with the 7 segments display)
+First remove the little nubs on each pots (to have the panel flush with the 7 segments display)
 
 ![remove tooth](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pot1.JPG)
 
