@@ -77,7 +77,9 @@ The power jumper is not necessary unless you want to take the module on road or 
 ![7 segments](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/7seg.JPG)
 
 You need to solder all the 10 pins to the header to have it staying in place.  
-Do this before soldering on the pcb  
+Do this before soldering on the pcb.
+
+⚠️  Please note that the 7 segments displays random information until the proper software is loaded.  This is a normal behavior because no level have be set yet by the micro-controller and all entries of the BCD decoder are floating undefined.   
 
 ## Adding the pots
 
@@ -109,7 +111,9 @@ Center and fix element in place (I use a pair of plastic pliers to avoid scratch
 
 ![plastic pliers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/plastic_plier.JPG)
 
-Add the cap and you are done. Please note that the caps are really hard to get in place and need a firm press. I use a droplet of oil to help them fitting in.
+Add the cap and you are done.
+
+⚠️ Please note that the caps are really hard to get in place and need a firm press. I use a droplet of oil to help them fitting in.
 
 # Testing
 
@@ -117,7 +121,7 @@ You can use the usb power to test the module by placing the jumper in place
 
 ![jumpers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/test.JPG)
 
-Attention !!! you will need to remove it prior installing the module in the your modular case to allow reseting/declaring the usb port to the computer each time you plug it.  
+⚠️ You will need to remove it prior installing the module in the your modular case to allow reseting/declaring the usb port to the computer each time you plug it.  
 If you leave it in place, you will have to switch your modular's power off and on to allow connecting the usb.
 
 
