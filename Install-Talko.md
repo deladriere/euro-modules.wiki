@@ -69,7 +69,7 @@ If you forgot how to install a library,  check this out : https://learn.adafruit
 - Paste the following code I made for this test : 
 
 
-'''
+```
 #include <Time.h> 
 
 void setup() { 
@@ -97,7 +97,8 @@ if(digits < 10)
 Serial.print('0'); 
 Serial.print(digits); 
 } 
-'''
+
+```
 
 The code must compile without error 
 
