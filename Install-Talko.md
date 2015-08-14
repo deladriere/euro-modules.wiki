@@ -106,10 +106,11 @@ Try now to upload that code.
 Open the Arduino's serial monitor (Tools/Serial Monitor) 
 It should display something like : 
 
+```
 elapsed time since reset 0:00:04 
 elapsed time since reset 0:00:05 
 elapsed time since reset 0:00:06 
-
+```
 
 If this works, close the Arduino IDE and goto step 7) 
 
