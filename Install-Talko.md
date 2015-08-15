@@ -38,6 +38,8 @@ Under the Arduino IDE, set this module as an Arduino Uno board using the "Tools/
 
 Pick the appropriate usb port discovered at Step 1 using the "Tools/Ports" menu 
 
+Verify that the programmer is set to AVRISPMK2  under Tools/Programmer
+
 Open the blink code provided by the Arduino IDE. 
 
 It is located under Files/Examples/01.Basics/Blink 
