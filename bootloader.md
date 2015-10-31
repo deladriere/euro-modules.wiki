@@ -22,8 +22,8 @@ Open the terminal in the directory where you downloaded the bootloader and type 
 It should respond : 
 ![Avrdude](images/avrdude.png)
 ##5) Verfify the USBtinyISP driver is installed 
-Connect the USBtiny programmer and type the same command `avrdude -c usbtiny -p m328p   `
-It should respond : 
+Connect the USBtiny programmer and type the same command `avrdude -c usbtiny -p m328p`
+It should respond :   
 ![Usbtiny](images/usbtiny.png)
 
 ##6)Verify the board is working 
@@ -39,8 +39,8 @@ It should respond :
 ![Atmega 328p](images/m328p.png)
 
 ##7) Program the fuses with this command 
-`avrdude -c usbtiny -p m328p  -qq  -U hfuse:w:0xDE:m -U lfuse:w:0xFF:m -U efuse:w:0x05:m`
-no response here 
+`avrdude -c usbtiny -p m328p  -qq  -U hfuse:w:0xDE:m -U lfuse:w:0xFF:m -U efuse:w:0x05:m`  
+(no response here) 
 ##8) Burn the bootloader with 
 
 `avrdude -c usbtiny -p m328p -b 9600 -F -U optiboot_atmega328.hex` 
