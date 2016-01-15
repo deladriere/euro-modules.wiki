@@ -118,14 +118,14 @@ If this works, close the Arduino IDE and goto step 7)
 
 #  7) Main code
 
-- Get the Talko code from here : https://github.com/deladriere/euro-modules/tree/master/Talko/Software/Talko_1
-- Create a Talko_1 folder under you Arduino/sketches directory
-- Copy Talko_1.ino, talkie2.cpp, talkie2.h to that folder 
+- Get the Talko code from here : https://github.com/deladriere/euro-modules/tree/master/Talko/Software/Talko
+- Create a Talko folder under you Arduino/sketches directory
+- Copy Talko.ino, talko.cpp, talko.h to that folder 
 
 
 # 8) Compile and upload Talko code 
 - Open the Arduino IDE 
-- Open Talko's code : File/Sketchbook/Talko_1 
+- Open Talko's code : File/Sketchbook/Talko 
 - Compile it 
 - Upload it 
 

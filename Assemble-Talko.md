@@ -46,9 +46,11 @@ How to assemble talko
 
 ## Extras
 
-Thonkiconn’ – 3.5mm Jack Sockets (x50)
+Thonkiconn’ – 3.5mm Jack Sockets (x50) : [Jacks connectors ](http://www.thonk.co.uk/shop/thonkiconn-3-5mm-jack-sockets-x50/)
 
-[Jacks connectors ](http://www.thonk.co.uk/shop/thonkiconn-3-5mm-jack-sockets-x50/)
+Alternative 7segment Fischer Electronic receptacle : [receptacle](http://be.farnell.com/fr-BE/fischer-elektronik/bl5-36z/header-socket-2-54mm-36way/dp/9728910)
+
+Thonk potentiometer [Alpha 9mm Pots](https://www.thonk.co.uk/shop/alpha-9mm-pots/)
 
 # Populate PCB
 
