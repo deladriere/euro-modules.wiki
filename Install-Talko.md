@@ -118,7 +118,7 @@ If this works, close the Arduino IDE and goto step 7)
 
 #  7) Main code
 
-- Get the Talko code from here : https://github.com/deladriere/euro-modules/tree/master/Talko/Software/Talko
+- Unzip the Talko code from here : https://github.com/deladriere/euro-modules/blob/master/Talko/Software/Talko/Talko.zip
 - Create a Talko folder under you Arduino/sketches directory
 - Copy Talko.ino, talko.cpp, talko.h to that folder 
 
