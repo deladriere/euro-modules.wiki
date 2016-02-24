@@ -23,7 +23,8 @@ If this works, leave the module connected and move to step 2)
 
 # 2) Arduino IDE
 
-Install the Arduino IDE 1.6.X from the Arduino web site : https://www.arduino.cc/en/main/software  
+Windows  : Install the Arduino IDE 1.0.6 from the Arduino web site : https://www.arduino.cc/en/main/software  
+Mac : Install the Arduino IDE 1.6.X from the Arduino web site : https://www.arduino.cc/en/main/software  
 Close the Aduino IDE for the moment.
 
 # 3) Power the module
