@@ -57,9 +57,13 @@ Close the Arduino IDE first
 
 The code uses a basic time library to tell the time since last gate trigger in bank 10. 
 
-The library is located here : http://www.pjrc.com/teensy/td_libs_Time.html 
+The library is located here :
 
-Extract the zip code and copy the entire Time folder under your Arduino/libraries folder 
+https://github.com/PaulStoffregen/Time/archive/master.zip
+
+Unzip and rename the Time-Master folder to Time before moving to your libraries folder
+
+Copy the entire Time folder under your Arduino/libraries folder 
 
 
 If you forgot how to install a library,  check this out : https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries
