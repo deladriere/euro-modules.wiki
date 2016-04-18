@@ -1,4 +1,4 @@
-How to assemble talko
+# How to assemble talko 1.1
 
 
 # BOM
@@ -50,7 +50,8 @@ Thonkiconn’ – 3.5mm Jack Sockets (x50) : [Jacks connectors ](http://www.thon
 
 Alternative 7segment Fischer Electronic receptacle : [receptacle](http://be.farnell.com/fr-BE/fischer-elektronik/bl5-36z/header-socket-2-54mm-36way/dp/9728910)
 
-Thonk potentiometer [Alpha 9mm Pots](https://www.thonk.co.uk/shop/alpha-9mm-pots/)
+Thonk potentiometer [Alpha 9 mm Pots](https://www.thonk.co.uk/shop/alpha-9mm-pots/)  
+Thonk Davies 1900h Clone Knob [Davies 1900h](https://www.thonk.co.uk/shop/knobs-davies-1900h-clone-metal/)
 
 # Populate PCB
 
@@ -58,7 +59,7 @@ Thonk potentiometer [Alpha 9mm Pots](https://www.thonk.co.uk/shop/alpha-9mm-pots
 
 ## Fix missing via
 There is a missing +5V via that need to be fixed.  
-Add a little wire to connect these to vias :  
+Add a little wire to connect these two vias :  
 
 ![missing via](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/wire.JPG)
 
@@ -68,20 +69,20 @@ Apply solder from the SMD side
 
 ## Add connectors 
 Start by adding the 3 connectors on the SMD side  
-The power jumper is not necessary unless you want to take the module on road or debug it before installing in the rack (I find useful to check the 7segment led before soldering the other components)  
+The power jumper is not necessary unless you want to take the module on the road or debug it before installing in the rack (I find useful to check the 7 segment led before soldering the other components)  
 
-![connnectors](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/connectors.JPG)
+![connectors](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/connectors.JPG)
 
 ## THT side
 
-## Prepare the 7segments display 
+## Prepare the 7 segments display 
 
 ![7 segments](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/7seg.JPG)
 
 You need to solder all the 10 pins to the header to have it staying in place.  
 Do this before soldering on the pcb.
 
-⚠️  Please note that the 7 segments displays random information until the proper software is loaded.  This is a normal behavior because no level have be set yet by the micro-controller and all entries of the BCD decoder are floating undefined.   
+⚠️  Please note that the 7 segments display random information until the proper software is loaded.  This is a normal behavior because no level has been set yet by the micro-controller and all entries of the BCD decoder are floating undefined.   
 
 ## Adding the pots
 
@@ -119,11 +120,11 @@ Add the cap and you are done.
 
 # Testing
 
-You can use the usb power to test the module by placing the jumper in place
+You can use the USB power to test the module by placing the jumper in place
 
 ![jumpers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/test.JPG)
 
-⚠️ You will need to remove it prior installing the module in the your modular case to allow reseting/declaring the usb port to the computer each time you plug it.  
-If you leave it in place, you will have to switch your modular's power off and on to allow connecting the usb.
+⚠️ You will need to remove it prior installing the module in the your modular case to allow resetting / declaring the USB port to the computer each time you plug it.  
+If you leave it in place, you will have to switch your modular's power off and on to allow connecting the USB.
 
 
