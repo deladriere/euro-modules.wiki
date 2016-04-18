@@ -35,9 +35,17 @@ Do this before soldering on the pcb.
 ⚠️  Please note that the 7 segments displays random information until the proper software is loaded.  
   This is a normal behavior because no level has been set yet by the micro-controller and all entries of the BCD decoder are floating undefined.  
 
+
+## Add the Switches
+
+⚠️ Please note that the 3 levels switch must be placed to the left and the 2 levels switch must be placed to the right
+
 ##Place all the THT components
 
 Add the component but don't solder them yet  
+
+
+
 
 ![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht.JPG)
 
@@ -62,6 +70,6 @@ You can use the USB power to test the module by placing the jumper in place
 ![jumpers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/test.JPG)
 
 ⚠️ You will need to remove it prior installing the module in the your modular case to allow resetting / declaring the USB port to the computer each time you plug it.  
-If you leave it in place, you will have to switch your modular's power off and on to allow connecting the USB.
+If you leave it in place, you will have to switch your modular power off and on to allow connecting the USB.
 
 
