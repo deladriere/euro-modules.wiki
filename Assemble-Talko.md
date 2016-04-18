@@ -1,4 +1,4 @@
-# How to assemble talko 1.2
+# How to assemble talko 1.2 (current version)
 (Talko 1.1 assembly manual is located [here](https://github.com/deladriere/euro-modules/wiki/Assemble-Talko_1.1)) 
 
 # BOM
@@ -35,21 +35,15 @@ Do this before soldering on the pcb.
 ⚠️  Please note that the 7 segments displays random information until the proper software is loaded.  
   This is a normal behavior because no level has been set yet by the micro-controller and all entries of the BCD decoder are floating undefined.  
 
-## Adding the pots
-
-First remove the little nubs on each pots (to have the panel flush with the 7 segments display)
-
-![remove tooth](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pot1.JPG)
-
-
 ##Place all the THT components
-
-
-## Place the panel
 
 Add the component but don't solder them yet  
 
 ![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht.JPG)
+
+## Place the panel
+
+
 
 Add the panel and hold it in place with some rubber band and adjust the position before soldering
 
