@@ -7,10 +7,7 @@ https://octopart.com/bom-lookup/2TyRBt4B
 
 ## Extras
 
-Thonkiconn’ – 3.5mm Jack Sockets (x50) : [Jacks connectors ](http://www.thonk.co.uk/shop/thonkiconn-3-5mm-jack-sockets-x50/)
-
-Alternative 7segment Fischer Electronic receptacle : [receptacle](http://be.farnell.com/fr-BE/fischer-elektronik/bl5-36z/header-socket-2-54mm-36way/dp/9728910)
-
+Thonkiconn’ – 3.5mm Jack Sockets (x50) : [Jacks connectors ](http://www.thonk.co.uk/shop/thonkiconn-3-5mm-jack-sockets-x50/)  
 Thonk potentiometer [Alpha 9 mm Pots](https://www.thonk.co.uk/shop/alpha-9mm-pots/)  
 Thonk Davies 1900h Clone Knob [Davies 1900h](https://www.thonk.co.uk/shop/knobs-davies-1900h-clone-metal/)
 
@@ -42,7 +39,7 @@ Place some tape as illustrated here to avoid these short cuts
 
 ## Add the Switches
 
-⚠️ Please note that the 3 levels switch **MUST** be placed to the ==left== and the 2 levels switch **MUST** be placed to the ==right==. These two switches look exactly identical, so you need to test them to find which one goes where.
+⚠️ Please note that the 3 levels switch **MUST** be placed to the **left** and the 2 levels switch **MUST** be placed to the **right**. These two switches look exactly identical, so you need to test them to find which one goes where.
 
 ## Place all the THT components
 
@@ -87,5 +84,8 @@ You can use the USB power to test the module by placing the jumper in place
 
 ⚠️ You will need to remove it prior installing the module in the your modular case to allow resetting / declaring the USB port to the computer each time you plug it.  
 If you leave it in place, you will have to switch your modular power off and on to allow connecting the USB.
+
+The pcb comes with the bootloader already flashed into the ATmega328p.
+The next steps consist of uploading the firmware as decribed in the manual : 
 
 
