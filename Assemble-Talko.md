@@ -1,4 +1,4 @@
-# How to assemble talko 1.2 (current version)
+# How to assemble Talko 1.2 (current version)
 (Talko 1.1 assembly manual is located [here](https://github.com/deladriere/euro-modules/wiki/Assemble-Talko_1.1)) 
 
 # BOM
@@ -21,47 +21,63 @@ Thonk Davies 1900h Clone Knob [Davies 1900h](https://www.thonk.co.uk/shop/knobs-
 Start by adding the 3 connectors on the SMD side  
 The power jumper is not necessary unless you want to take the module on the road or debug it before installing in the rack (I find useful to check the 7 segment led before soldering the other components)  
 
-![connectors](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/connectors.JPG)
+![connectors](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/connectors1-2.JPG)
 
 ## THT side
 
 ## Prepare the 7 segments display 
 
-![7 segments](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/7seg.JPG)
+![7 segments](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/7seg1_2.JPG)
 
-You need to solder all the 10 pins to the header to have it staying in place.  
-Do this before soldering on the pcb.
+Place the two 5 pins headers on the 7 segments display
 
 ⚠️  Please note that the 7 segments displays random information until the proper software is loaded.  
   This is a normal behavior because no level has been set yet by the micro-controller and all entries of the BCD decoder are floating undefined.  
 
+## Protect the via
+The rotary could short cut some via.
+Place some tape as illustrated here to avoid these short cuts
+
+![plastic pliers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/Rot1.JPG)
 
 ## Add the Switches
 
-⚠️ Please note that the 3 levels switch must be placed to the left and the 2 levels switch must be placed to the right
+⚠️ Please note that the 3 levels switch **MUST** be placed to the ==left== and the 2 levels switch **MUST** be placed to the ==right==. These two switches look exactly identical, so you need to test them to find which one goes where.
 
-##Place all the THT components
+## Place all the THT components
 
 Add the component but don't solder them yet  
 
 
-
-
-![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht.JPG)
+![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht1-2.JPG)
 
 ## Place the panel
 
+Add the panel and hold it in place by screwing the pot's nuts  
+Adjust the position of the different item.
+⚠️  Do not solder yet
+
+![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/Panel1-2.JPG)
 
 
-Add the panel and hold it in place with some rubber band and adjust the position before soldering
+## Adjust the LED segment high
 
-![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/rubber.JPG)
+Use tape to make sure the LED display sit flat with the panel before soldering the header pins
+
+![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/Tape1_2.JPG)
  
-Center and fix element in place (I use a pair of plastic pliers to avoid scratching the panel)
+Center and fix element in place (I use a pair of plastic pliers to avoid scratching the panel) before soldering
 
-![plastic pliers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/plastic_plier.JPG)
+![plastic pliers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/plastic_plier1_2.JPG)
 
-Add the knobs on the pots and you are done.
+# Final
+
+Add the knobs on the pots and you are done
+![knobs](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/Knobs1_2.JPG)
+
+Don't let the knob sit all the way down because they will scrub on the nuts and add extra drag to the movement
+
+The knob on the rotary must allows its switch to click, so don't fix it too low.
 
 # Testing
 
