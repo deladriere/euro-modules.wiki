@@ -86,6 +86,6 @@ You can use the USB power to test the module by placing the jumper in place
 If you leave it in place, you will have to switch your modular power off and on to allow connecting the USB.
 
 The pcb comes with the bootloader already flashed into the ATmega328p.
-The next steps consist of uploading the firmware as decribed in the manual : 
+The next steps consist of uploading the firmware as decribed in the [user manual](http://www.polaxis.be/wp-content/uploads/2016/05/Talko-Manual-1_2.pdf)
 
 
