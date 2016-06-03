@@ -1,15 +1,9 @@
 # How to assemble Talko 1.2 (current version)
 (Talko 1.1 assembly manual is located [here](https://github.com/deladriere/euro-modules/wiki/Assemble-Talko_1.1)) 
 
-<<<<<<< HEAD
 ![image](images/attention.png )
 
 Attention: the 2 switches are differents but look exactly the same. Read ahead for detailled instructions ! 
-
-
-=======
-Attention: the 2 switches are differents but look exactly the same. Read ahead for detailled instructions ! ![image](images/attention.png)
->>>>>>> 19fbfd181ad6cdd2b03bbc0ad750544a2fd0119b
 
 # BOM
 
