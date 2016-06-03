@@ -56,7 +56,8 @@ Add the component but don't solder them yet
 
 Add the panel and hold it in place by screwing the pot's nuts  
 Adjust the position of the different item.
-<span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span>  Do not solder yet
+<span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span>  Do not solder yet  
+(note that the rotary has no nut)
 
 ![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/Panel1-2.JPG)
 
