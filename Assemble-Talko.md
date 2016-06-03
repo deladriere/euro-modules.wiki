@@ -1,11 +1,15 @@
 # How to assemble Talko 1.2 (current version)
 (Talko 1.1 assembly manual is located [here](https://github.com/deladriere/euro-modules/wiki/Assemble-Talko_1.1)) 
 
+<<<<<<< HEAD
 ![image](images/attention.png )
 
 Attention: the 2 switches are differents but look exactly the same. Read ahead for detailled instructions ! 
 
 
+=======
+Attention: the 2 switches are differents but look exactly the same. Read ahead for detailled instructions ! ![image](images/attention.png)
+>>>>>>> 19fbfd181ad6cdd2b03bbc0ad750544a2fd0119b
 
 # BOM
 
@@ -34,7 +38,7 @@ The power jumper is not necessary unless you want to take the module on the road
 
 Place the two 5 pins headers on the 7 segments display
 
-⚠️  Please note that the 7 segments displays random information until the proper software is loaded.  
+<span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span>  Please note that the 7 segments displays random information until the proper software is loaded.  
   This is a normal behavior because no level has been set yet by the micro-controller and all entries of the BCD decoder are floating undefined.  
 
 ## Protect the via
@@ -45,7 +49,7 @@ Place some tape as illustrated here to avoid these short cuts
 
 ## Add the Switches
 
-⚠️ Please note that the 3 levels switch **MUST** be placed to the **left** and the 2 levels switch **MUST** be placed to the **right**. These two switches look exactly identical, so you need to test them to find which one goes where.
+<span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span> Please note that the 3 levels switch **MUST** be placed to the **left** and the 2 levels switch **MUST** be placed to the **right**. These two switches look exactly identical, so you need to test them to find which one goes where.
 
 ## Place all the THT components
 
@@ -58,7 +62,7 @@ Add the component but don't solder them yet
 
 Add the panel and hold it in place by screwing the pot's nuts  
 Adjust the position of the different item.
-⚠️  Do not solder yet
+<span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span>  Do not solder yet
 
 ![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/Panel1-2.JPG)
 
@@ -88,7 +92,7 @@ You can use the USB power to test the module by placing the jumper in place
 
 ![jumpers](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/test.JPG)
 
-⚠️ You will need to remove it prior installing the module in the your modular case to allow resetting / declaring the USB port to the computer each time you plug it.  
+<span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span> You will need to remove it prior installing the module in the your modular case to allow resetting / declaring the USB port to the computer each time you plug it.  
 If you leave it in place, you will have to switch your modular power off and on to allow connecting the USB.
 
 The pcb comes with the bootloader already flashed into the ATmega328p.
