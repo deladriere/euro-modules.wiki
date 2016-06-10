@@ -3,7 +3,7 @@
 
 ![image](images/attention.png )
 
-Attention: the 2 switches are differents but look exactly the same. Read ahead for detailled instructions ! 
+Attention: the 2 switches are differents but look almost the same. Read ahead for detailled instructions ! 
 
 # BOM
 
@@ -48,7 +48,9 @@ Place some tape as illustrated here to avoid these short cuts
 ## Place all the THT components
 
 Add the component but don't solder them yet  
+Please make sure the WMSP3 is placed on the left and the WMSP1 is placed on the right :
 
+![image](images/switches.png)
 
 ![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht1-2.JPG)
 
