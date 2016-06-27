@@ -52,6 +52,8 @@ Please make sure the WMSP3 is placed on the left and the WMSP1 is placed on the 
 
 ![image](images/switches.png)
 
+Make sure the LED's dot is placed in the bottom right corner.
+
 ![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht1-2.JPG)
 
 ## Place the panel
