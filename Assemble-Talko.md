@@ -27,10 +27,10 @@ The power jumper is not necessary unless you want to take the module on the road
 ## THT side
 
 ## Prepare the 7 segments display 
+if you have the short legs version, Place the two 5 pins headers on the 7 segments display
 
-![7 segments](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/7seg1_2.JPG)
+![image](images/legs.jpg)
 
-Place the two 5 pins headers on the 7 segments display
 
 <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span>  Please note that the 7 segments displays random information until the proper software is loaded.  
   This is a normal behavior because no level has been set yet by the micro-controller and all entries of the BCD decoder are floating undefined.  
@@ -48,10 +48,7 @@ Place some tape as illustrated here to avoid these short cuts
 ## Place all the THT components
 
 Add the component but don't solder them yet  
-Please make sure the WMSP3 is placed on the left and the WMSP1 is placed on the right :
-
-![image](images/switches.png)
-
+Please **make sure** the 3 positions switch is placed on the left and the 2 positions  is placed on the right.
 Make sure the LED's dot is placed in the bottom right corner.
 
 ![place panel](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/tht1-2.JPG)
@@ -78,10 +75,9 @@ Center and fix element in place (I use a pair of plastic pliers to avoid scratch
 
 # Final
 
-Add the knobs on the pots and you are done
-![knobs](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/Knobs1_2.JPG)
+Add the knobs on the pots and you are done !
 
-Don't let the knob sit all the way down because they will scrub on the nuts and add extra drag to the movement
+If you have the Davies 1900 lone knobs, don't let the knob sit all the way down because they will scrub on the nuts and add extra drag to the movement
 
 The knob on the rotary must allows its switch to click, so don't fix it too low.
 
