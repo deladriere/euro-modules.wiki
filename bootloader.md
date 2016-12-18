@@ -49,4 +49,14 @@ and it will respond
 
 ![Bootloader](images/bootloader.png)
 
+
 You should now be able to upload code via the usb port using the Arduino IDE
+
+You can also flash the bootloader using the Arduino IDE
+
+1. Connect the programmer to usb
+2. launch Arduino software 
+3.  go to Tools/Boards and choose Arduino/Genuino Uno
+4. go to Tools/Pogrammer and choose USBasp or USBtinyISP (depending the programmer you have)
+5. Connect the programmer to the board (same as in my procedure, be careful with the polarity)
+6. go to Tools/Burn Bootloader (bottom of the Tools menu)
