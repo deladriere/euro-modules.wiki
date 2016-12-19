@@ -1,7 +1,7 @@
 #How to flash the bootloader using the USBtinyISP programmer
 
 ## Long version
-
+(short version at the end of this page)
 ##1) Install Winavr 
 http://www.ladyada.net/learn/avr/setup-win.html 
 you should be able to run avrdude from the command line as explained in this tutorial 
@@ -61,9 +61,8 @@ You can also flash the bootloader using the Arduino IDE
 2. launch Arduino software 
 3.  go to Tools/Boards and choose Arduino/Genuino Uno
 4. go to Tools/Pogrammer and choose USBasp or USBtinyISP (depending the programmer you have)
-5. Connect the programmer to the board (same as in my procedure, be careful with the polarity)
+5. Connect the programmer to the board (be careful with the polarity, see lon version)
 6. go to Tools/Burn Bootloader (bottom of the Tools menu)
-7. 
 
 
 ----
