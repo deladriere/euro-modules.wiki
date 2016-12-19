@@ -29,7 +29,7 @@ The power jumper is not necessary unless you want to take the module on the road
 ## Prepare the 7 segments display 
 if you have the short legs version, Place the two 5 pins headers on the 7 segments display
 
-![image](images/legs.jpg)
+![image](images/legs.png)
 
 
 <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span>  Please note that the 7 segments displays random information until the proper software is loaded.  
