@@ -45,6 +45,14 @@ Place some tape as illustrated here to avoid these short cuts
 
 <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span> Please note that the 3 levels switch **MUST** be placed to the **left** and the 2 levels switch **MUST** be placed to the **right**. These two switches look exactly identical, so you need to test them to find which one goes where.
 
+
+## Adding the pots
+
+Please check if your pot models have any anti-rotational tag to remove.
+Use a pair of cutting plyers to remove the little nub on each pots (to have the panel sitting flush with the 7 segments display)
+
+![remove tooth](https://raw.githubusercontent.com/deladriere/euro-modules/master/Talko/Img/pot1.JPG)
+
 ## Place all the THT components
 
 Add the component but don't solder them yet  
