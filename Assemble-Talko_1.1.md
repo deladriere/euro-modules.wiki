@@ -31,7 +31,7 @@ Talko 1.2 assembly page is located here https://github.com/deladriere/euro-modul
 | 1 | J4 | THONKICONN | BEND |  Thonkiconn’ – 3.5mm Jack Sockets (x50) |
 | 1 | LOOP | TL36PO | S3 | 612-200ASP1T1A1M2R |
 | 1 | MCP2200 | MCP2200 | IC5 | 579-MCP2200-I/SO |
-| 1 | MEGA8-AI | MEGA8-AI | IC1 | 556-ATMEGA328P-AU |
+| 1 | ATMEGA328P | ATMEGA328P | IC1 | 556-ATMEGA328P-AU |
 | 1 | USB | USBPTH-VERTICAL | X3 | 855-M701-330442 |
 | 1 | USB Power | JP1E | JP1 | 571-826646-2 |
 
