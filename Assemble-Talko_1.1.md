@@ -9,10 +9,9 @@ Talko 1.2 assembly page is located here https://github.com/deladriere/euro-modul
 | 1 |  | 10 PIN HEADER | POWER |  571-5-146258-5 |
 | 1 |  | VREG LM1117SOT223 | IC3  | 621-AZ1117H-5.0TRE |
 | 2 |  | 7 seg Header |  | 517-929870-01-05-RA |
-| 4 | 100nf | C-EUC0805 | C1, C2 , C8, C10 | 77-VJ0805V104MXBPBC |
+| 4 | 100nf | C-EUC0805 | C1,C8, C10 | 77-VJ0805V104MXBPBC |
 | 5 | 10K | POT | BANK, RV1, RV2, RV3, RV4 |  688-RK09L1140A2U |
 | 3 | 10K | R-US_M0805 | R2, R10, R11 |  754-RR1220P-103D |
-| 1 | 10nf | C-EUC0805 | C7  |77-VJ0805Y103JXAPBC |
 | 3 | 10u | CPOL-EUR/2012-12R | C3, C4, C9 | 581-F981C106MSAAS1 |
 | 1 | 16 MHz | CRYSTALCTS406 | Q1 | 774-406C35S16M00000 |
 | 2 | 18p | C-USC0805K | C5, C6 | 77-VJ0805A180GXQCBC |
@@ -21,7 +20,6 @@ Talko 1.2 assembly page is located here https://github.com/deladriere/euro-modul
 | 8 | 470R | R-US_M0805 | R1, R3, R4, R5, R6, R7, R8, R9 | 754-RR1220P-471D |
 | 1 | 4511D | 4511D | IC2 | 863-MC14511BDG |
 | 1 | 470n | CAP0805 | C13 | 77-VJ0805Y474KXQTBC |
-| 1 | 47K | R-EU_M0805 | R13 | 754-RR1220P-473D |
 | 1 | 7-SEG| 7-SEG_SA52-11 | LED3 | 604-SC52-11SRWA |
 | 1 | AVR_SPI | AVR_SPI_PRG_62X3_LOCK | J1 | 571-826925-3 |
 | 5 | BAT54S | DIODE_2CACA-SOT23 | D2, D3, D4, D5, D12 | 78-BAT54S-E3-08 |
