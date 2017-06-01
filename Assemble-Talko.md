@@ -98,7 +98,10 @@ You can use the USB power to test the module by placing the jumper in place
 <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:5% 27.5%;background-size:4100%" title="warning"></span></span> You will need to remove it prior installing the module in the your modular case to allow resetting / declaring the USB port to the computer each time you plug it.  
 If you leave it in place, you will have to switch your modular power off and on to allow connecting the USB.
 
-The pcb comes with the bootloader already flashed into the ATmega328p.
+The kit pcb comes with the ATmega328p fuses set and the bootloader already flashed. This allows Talko to behave like an Arduino Uno board.
+
+**Note to Makers**: if you are making you own Talko from scratch (not assembling the kit),  you will need to set the ATmega328p fuses and flash the bootloader yourself using an ISP AVR programmer. The fuses seetings and the bootloader can be found here : [https://github.com/deladriere/euro-modules/tree/master/Talko/Firmware](https://github.com/deladriere/euro-modules/tree/master/Talko/Firmware)
+
 The next steps consist of uploading the firmware as decribed in the [user manual](http://www.polaxis.be/wp-content/uploads/2016/05/Talko-Manual-1_2.pdf)
 
 
