@@ -5,9 +5,6 @@
 
 Attention: the 2 switches are differents but look almost the same. Read ahead for detailled instructions ! 
 
-# BOM
-
-https://octopart.com/bom-lookup/2TyRBt4B
 
 ## Extras
 
